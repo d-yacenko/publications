@@ -43,6 +43,40 @@ international_ratings_audit:
   report: "WESTERN_RATINGS.md"
   status: "partial; primary JCR and CiteScore verification pending"
 publications:
+  - id: "PUB-018"
+    type: "article"
+    category: "verified"
+    author: "Яценко, Дмитрий Владимирович and Petrushin, Ivan"
+    title: "A Compact Recurrent Backbone with Shared-Cell Unrolling and Runtime Depth Control"
+    venue: "Transactions on Machine Learning Research"
+    issn: "2835-8856"
+    year: 2026
+    month: "December"
+    url: "https://openreview.net/forum?id=VdkpM1YKFf"
+    certification: "Reproducibility Certification"
+    publication_status: "published"
+    verification_source: "Author-provided screenshot of official TMLR accepted papers listing and publisher BibTeX; OpenReview inaccessible during check"
+    checked: "2026-12-02"
+    vak_audit: "Не подтверждена"
+    white_list_audit: "Не подтверждён"
+    scopus_venue_indexed: true
+    scopus_venue_source: "https://publishers.issn.org/resource/ISSN-L/2835-8856"
+    scopus_audit: "Journal indexed; article-level record not yet verified"
+    wos_core_audit: "Not confirmed"
+    sjr_latest: 0.744
+    sjr_latest_year: 2025
+    sjr_latest_best_quartile: "Q2"
+    sjr_latest_source: "https://www.scimagojr.com/journalrank.php?country=US&openaccess=true&openaccess_diamond=true&ord=desc&order=tr"
+    sjr_at_publication: null
+    sjr_best_quartile_at_publication: null
+    venue_h_index: 41
+    citescore_latest: 3.8
+    citescore_latest_year: 2025
+    citescore_latest_best_quartile: "Q2"
+    citescore_source: "https://journalindexes.com/transactions-on-machine-learning-research-28358856/"
+    citescore_verification: "Secondary source; primary Elsevier verification pending"
+    international_rating_checked: "2026-12-02"
+
   - id: "PUB-015"
     type: "article"
     category: "verified"
