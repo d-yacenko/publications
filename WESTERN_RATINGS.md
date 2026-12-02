@@ -4,6 +4,7 @@
 
 | ID | Издание | Scopus | WoS Core / профиль | Квартили и метрики | Источник |
 |---|---|---|---|---|---|
+| PUB-018 | Transactions on Machine Learning Research | Журнал индексируется; статья не сверена | Не подтверждено | SJR 2025: 0.744, Q2; H-index 41; CiteScore 2025: 3.8, Q2 (вторичный источник) | [SCImago](https://www.scimagojr.com/journalrank.php?country=US&openaccess=true&openaccess_diamond=true&ord=desc&order=tr), [ISSN](https://publishers.issn.org/resource/ISSN-L/2835-8856), [CiteScore](https://journalindexes.com/transactions-on-machine-learning-research-28358856/) |
 | PUB-015 | Медицинская техника | Scopus указан для издания в РЦНИ; статья не сверена | не установлено | Исторические CiteScore Q4 (General Medicine, 2011–2014); не переносить на 2026 | [Источник](https://journalrank.rcsi.science/ru/record-sources/quartiles/29774/?order=Desc&page=1&pagesize=25&sort=TypeId) |
 | PUB-001 | Труды ИСП РАН | не подтверждено | Not Indexed (профиль) | не установлено | [Источник](https://journalrank.rcsi.science/ru/record-sources/details/29974/) |
 | WIP-002 | Вопросы кибербезопасности | не подтверждено | Not Indexed (профиль) | не установлено | [Источник](https://journalrank.rcsi.science/ru/record-sources/details/29601/) |
@@ -39,7 +40,10 @@
 
 | Тип источника | Q1 | Q2 | Q3 | Q4 | Квартиль не установлен |
 |---|---:|---:|---:|---:|---:|
-| Опубликованные журнальные статьи (10) | 0 | 0 | 0 | 0 | 10 |
+| Опубликованные журнальные статьи (11) | 0 | 0 | 0 | 0 | 11 |
 | Работа в книжной серии LNNS | 0 | 0 | 0 | 1 | 0 |
 
 Подсчёт по лучшему подтверждённому SJR-квартилю источника в год публикации. Неизвестный квартиль не равен Q4 и не означает отсутствие в SCImago. Для LNNS зафиксированы SJR 0.171 (2023) и 0.165 (2025). Для ожидаемого перевода в Biomedical Engineering зафиксирован SJR 0.147 (2025); он исключён из статистики опубликованных работ. JIF, CiteScore и SNIP не подменяются SJR. H-index изданий и интервалы покрытия Scopus пока не подтверждены.
+
+
+Обновление 02.12.2026: TMLR — SJR 2025 Q2 (0.744), H-index 41 по SCImago; CiteScore 2025 3.8 Q2 по вторичному источнику. Квартиль за 2026 год не установлен. Отдельно в сводке учитывается одна журнальная статья с подтверждённым последним доступным SJR Q2; в распределении строго за год публикации она остаётся неизвестной. Индексация журнала Scopus подтверждается ISSN Portal, но карточка новой статьи не проверена.
